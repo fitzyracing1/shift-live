@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shift-live"
+version = "0.1.0"
+description = "Always-on supervised shift-mcp server and tunnel for Termux, with backoff restarts, status and Termux:Boot autostart."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Joshua Almeida (fitzyracing1)" }]
+dependencies = []
+keywords = ["mcp", "model-context-protocol", "termux", "android", "termux-api"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: Android",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: System :: Systems Administration",
+]
+
+[project.scripts]
+shift-live = "shift_live.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/fitzyracing1/shift-live"
+Repository = "https://github.com/fitzyracing1/shift-live"
+Issues = "https://github.com/fitzyracing1/shift-live/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
